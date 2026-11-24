@@ -2,7 +2,7 @@
 
 Номер у списку: **13**. Варіант макета: **1**, оскільки `(13 − 1) % 3 + 1 = 1`. Методологія: **BEM + SMACSS**.
 
-- [Опублікована сторінка](https://github.com/Oleh-0-0/landing-bang-olufsen)
+- [Опублікована сторінка](https://oleh-0-0.github.io/landing-bang-olufsen/?utm_source=chatgpt.comn)
 - [Макет Figma — сторінка B&O](https://www.figma.com/design/xIVUXiPZ3hdpEFiIC0qbTL/BOSE-New-Version)
 - [Умова роботи](https://github.com/Computer-Science-Department-ChNU/web-technologies/blob/main/html-css/labs/lab-10/lab-10.adoc)
 
@@ -77,11 +77,11 @@ npm run images
 
 ## Завдання 6. Валідація та PageSpeed
 
-W3C: **0 помилок, 0 попереджень**. [Перевірити опубліковану сторінку](https://validator.w3.org/nu/?doc=https%3A%2F%2Fhlavachuk.github.io%2Flanding-bang-olufsen%2F). [Машинний звіт перевірки HTML](docs/checks/w3c-source.json).
+W3C: **0 помилок, 0 попереджень**. [Перевірити опубліковану сторінку](https://validator.w3.org/nu/?doc=https%3A%2F%2Foleh-0-0.github.io%2Flanding-bang-olufsen%2F%3Futm_source%3Dchatgpt.comn).
 
 ![W3C Validator](docs/screenshots/w3c-validator.jpg)
 
-[Звіт PageSpeed Insights](https://pagespeed.web.dev/analysis/https-hlavachuk-github-io-landing-bang-olufsen/ou48dl1mbzcz65wt6qe566?form_factor=mobile).
+[Звіт PageSpeed Insights](https://pagespeed.web.dev/analysis/https-oleh-0-0-github-io-landing-bang-olufsen/o3j2mcb5uud1eepqu1y58i?form_factor=desktop).
 
 | Режим   | Performance | Accessibility | Best Practices | SEO |
 | ------- | ----------- | ------------- | -------------- | --- |
